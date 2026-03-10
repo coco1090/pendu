@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Culture Générale | Corentin Dumontet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Sora:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="gradient-text">🧠 Quiz Culture Générale</h1>
+    <p class="subtitle">Testez vos connaissances en 10 questions !</p>
+
+    <div id="quiz-container" class="quiz-container">
+      <!-- Écran d'accueil -->
+      <div id="welcome-screen" class="screen active">
+        <div class="welcome-content">
+          <p class="info">🎯 10 questions de culture générale</p>
+          <p class="info">⏱️ Pas de limite de temps</p>
+          <p class="info">🏆 Score affiché à la fin</p>
+          <button class="btn-primary" id="start-btn">🚀 Commencer le quiz</button>
+        </div>
+      </div>
+
+      <!-- Écran de jeu -->
+      <div id="quiz-screen" class="screen">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress"></div>
+        </div>
+
+        <div class="question-info">
+          <span>Question <span id="current-q">1</span>/10</span>
+          <span>Score : <span id="score">0</span></span>
+        </div>
+
+        <div class="question-card">
+          <h2 id="question">Question ici</h2>
+          <div class="answers" id="answers"></div>
+        </div>
+      </div>
+
+      <!-- Écran de résultat -->
+      <div id="result-screen" class="screen">
+        <div class="result-content">
+          <div class="score-display">
+            <p class="result-text" id="result-text">Bravo !</p>
+            <div class="final-score" id="final-score">0/10</div>
+            <p class="result-message" id="result-message"></p>
+          </div>
+          <button class="btn-primary" id="restart-btn">🔄 Recommencer</button>
+        </div>
+      </div>
+    </div>
+
+    <a href="../index.php#projets" class="btn-back">← Retour</a>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
